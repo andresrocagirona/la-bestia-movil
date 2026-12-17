@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797462641|11202568';
+const CACHE_VERSION = '1797496428|12242091';
 /** @type {string} */
 const CACHE_PREFIX = 'La Bestia-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
